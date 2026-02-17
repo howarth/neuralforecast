@@ -46,3 +46,4 @@ from .crossformer import Crossformer
 from .patchtstmultivariate import PatchTSTMultivariate
 from .timerxl import TimerXL
 from .chronos2 import Chronos2
+from .momentvar import MOMENTVar

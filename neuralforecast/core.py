@@ -74,6 +74,7 @@ from neuralforecast.models import (
     PatchTSTMultivariate,
     TimerXL,
     Chronos2,
+    MOMENTVar,
 )
 from .common._base_auto import BaseAuto, MockTrial
 from neuralforecast.utils import (
@@ -216,7 +217,9 @@ MODEL_FILENAME_DICT = {
     "autotimerxl": TimerXL,
     "crossformer": Crossformer,
     "autocrossformer": Crossformer,
-    "chronos2": Chronos2
+    "chronos2": Chronos2,
+    "momentvar" : MOMENTVar,
+    "automomentvar" : MOMENTVar
 }
 
 # %% ../nbs/core.ipynb 8
